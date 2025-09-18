@@ -3,13 +3,13 @@
 # settings and rules.
 
 # library name
-lib.name = helloworld~
+lib.name = midilooper
 
 # input source file (class name == source file basename)
-class.sources = helloworld~.c
+class.sources = midilooper.c
 
 # all extra files to be included in binary distribution of the library
-datafiles = helloworld~-help.pd helloworld~-meta.pd README.md
+datafiles = midilooper-help.pd  README.md
 
 # include Makefile.pdlibbuilder from submodule directory 'pd-lib-builder'
 PDLIBBUILDER_DIR=pd-lib-builder/
